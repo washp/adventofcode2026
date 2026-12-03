@@ -25,4 +25,4 @@ rustc-ice-*.txt
 
 # AoC specific
 **/input.txt
-**/example_input
+**/example_input*
